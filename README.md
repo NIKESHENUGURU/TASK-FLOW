@@ -166,7 +166,7 @@ Vite writes the production files to `client/dist`. To serve that build locally f
 
 The API rejects missing or blank titles, invalid status and priority values, invalid due dates, and unrecognized fields. It validates MongoDB IDs before database lookup and distinguishes invalid IDs from tasks that do not exist. Express centralizes JSON error responses; unexpected server errors are logged and returned as a generic `500` message. JSON request bodies are limited to 10 KB.
 
-Recorded implementation checks include passing backend tests, frontend lint and production-build checks, an invalid MongoDB URI startup check, and local health/CORS and Vite page checks. A successful connection to the developer's Atlas cluster and a full browser-based CRUD session were not recorded. See [the CodeZero activity log](docs/CodeZero-usage.md) for what was and was not independently verified.
+Recorded implementation checks include passing backend tests, frontend lint and production-build checks, an invalid MongoDB URI startup check, and local health/CORS and Vite page checks. The developer independently verified a successful MongoDB Atlas connection, task persistence through the CRUD API, and browser-based frontend workflows including task creation, status updates, search, filtering, and deletion. Automated backend route tests use mocked Mongoose methods and therefore do not independently verify database persistence. . See [the CodeZero activity log](docs/CodeZero-usage.md) for what was and was not independently verified.
 
 ## Known limitations
 
