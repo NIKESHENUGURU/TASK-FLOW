@@ -176,3 +176,35 @@ Recorded implementation checks include passing backend tests, frontend lint and 
 - The automated backend route tests use mocked model methods; they do not prove persistence against a live Atlas cluster.
 - No automated frontend component or end-to-end tests are configured.
 - Deployment, production environment management, and monitoring are not configured.
+
+
+## Application Screenshots
+
+### 1. TaskFlow Dashboard
+![TaskFlow Dashboard](docs/screenshots/01-dashboard.png)
+
+### 2. Create a Task
+![Create Task](docs/screenshots/02-create-task.png)
+
+### 3. Search and Filter
+![Search and Filter](docs/screenshots/03-search-filter.png)
+
+### 4. Update Task Status
+![Update Task Status](docs/screenshots/04-update-status.png)
+
+### 5. GitHub Repository
+![GitHub Repository](docs/screenshots/05-github-repository.png)
+
+## AI Development Experience – CodeZero
+
+I used the CodeZero VS Code extension during the development of TaskFlow to assist with understanding the project, implementation, integration, and documentation.
+
+The following are five development activities:
+
+1. **Project understanding and architecture:** Used CodeZero to inspect the project requirements and plan the MERN application structure.
+2. **MERN scaffolding:** Used CodeZero to create the initial Express backend and React frontend. Independently verified that both applications started successfully.
+3. **MongoDB integration:** Used CodeZero to implement the MongoDB connection. Independently verified the Atlas connection.
+4. **Task API development:** Used CodeZero to implement the task model, CRUD endpoints, validation, and error handling. Independently tested the API operations and ran the backend test suite.
+5. **Frontend and documentation:** Used CodeZero to develop the React task management interface and project documentation. Independently tested task creation, status updates, search, filtering, and deletion, and verified the production build.
+
+For more details, see [CodeZero Development Activity Log](docs/CodeZero-usage.md).
